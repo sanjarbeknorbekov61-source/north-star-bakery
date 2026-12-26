@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -21,9 +22,17 @@
   </header>
   <main class="products-page">
     <h1>Our bakery products</h1>
+    <section class="card favorites" id="favorites" hidden aria-labelledby="favorites-title">
+      <h2 id="favorites-title">Your bakery favorites</h2>
+      <p>Save products you like and bring your list to the pre-order form.</p>
+      <p id="favorite-status" role="status" aria-live="polite">No favorites saved yet.</p>
+      <ul id="favorite-list" class="favorite-list"></ul>
+      <a id="favorite-request" class="button" href="contact.html?favorites=1" hidden>Use favorites in a request</a>
+    </section>
     <section class="card breads">
       <h2>Breads</h2>
       <p>Fresh sourdough, sandwich loaves and crusty rolls: $4-$9.</p>
+      <button type="button" class="favorite-button" data-favorite="bread" aria-pressed="false" hidden>Save Signature Loaf</button>
       <div class="bread-gallery">
       <img src="media/bakery-bread_c.png" width="320"
         alt="Golden and dark-crusted bread loaves in a bakery display">
@@ -39,10 +48,12 @@
     <section class="card">
       <h2>Pastries</h2>
       <p>Cookies, croissants and seasonal treats: $2-$5 each.</p>
+      <button type="button" class="favorite-button" data-favorite="pastry" aria-pressed="false" hidden>Save bakery pastries</button>
     </section>
     <section class="card">
       <h2>Cakes</h2>
       <p>Classic celebration cakes made to order: $25-$55.</p>
+      <button type="button" class="favorite-button" data-favorite="cake" aria-pressed="false" hidden>Save celebration cakes</button>
       <p>Prices are sample ranges; final prices depend on your request.</p>
       <p><a class="button" href="contact.html">Ask about a pre-order</a>.</p>
     </section>

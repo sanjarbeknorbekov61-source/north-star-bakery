@@ -95,3 +95,24 @@ fieldset p:last-child { margin-bottom: 0; }
   .location { flex: 1 1 34%; }
   .request { flex: 1 1 66%; }
 }
+
+/* Touchstone 4: favorites and form feedback, using the existing palette. */
+[hidden] { display: none !important; }
+.favorite-list { padding-left: 1.4rem; margin: 0 0 1rem; }
+.favorite-list:empty { display: none; }
+.favorite-button, .secondary-button {
+  background: var(--white); color: var(--rust);
+  margin: 0 0 0.85rem;
+}
+.favorite-button[aria-pressed="true"] { background: var(--rust); color: var(--white); }
+.favorite-button:hover, .secondary-button:hover { color: var(--white); }
+.saved-items {
+  border: 1px solid var(--rust); background: var(--cream);
+  border-radius: 0.35rem; padding: 0.85rem; margin-bottom: 1rem;
+}
+.saved-items p { margin-bottom: 0.6rem; }
+.saved-items p:empty, .form-status:empty { display: none; }
+.field-error { display: block; color: var(--rust); font-size: 0.92rem; font-weight: bold; }
+.field-error:empty { display: none; }
+[aria-invalid="true"] { border: 2px solid var(--rust); }
+.form-status { font-weight: bold; margin-top: 0.85rem; }
